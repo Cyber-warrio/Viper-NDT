@@ -1,0 +1,95 @@
+# ================================================================= #
+#                   VIPER-NDT-Crawler .gitignore                    #
+# ================================================================= #
+
+# --- General ---
+# System files
+.DS_Store
+Thumbs.db
+
+# Log files
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.swp
+
+# --- IDEs & Editors ---
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# --- Sensitive Information ---
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Service account keys
+serviceAccountKey.json
+
+# --- Python ---
+# Bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+*.egg
+pip-wheel-metadata/
+
+# Databases
+*.sqlite3
+*.db
+
+# Unit test / coverage
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints
+
+# --- Node.js / Frontend ---
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Dependencies
+VIPER_Frontend/node_modules/
+
+# Build outputs
+VIPER_Frontend/dist/
+VIPER_Frontend/dist-ssr/
+
+# Local config
+VIPER_Frontend/*.local
+
+# --- Project Specific ---
+# AI Server mission data (generated at runtime)
+AI_Server/missions/
+
+# Model files (downloaded, not tracked in git)
+*.pt
+*.pth
+*.ckpt
+*.onnx
+
+# Raspberry Pi artifacts
+*.pid
